@@ -1,7 +1,7 @@
 /* Sub 60: shared look for every page. Eighties football kit: sky pinstripe, claret, gold. */
-@font-face{font-family:'Racing Sans One';font-display:swap;src:url(racing-sans-one.woff2) format('woff2')}
+@font-face{font-family:Shrikhand;font-display:swap;src:url(shrikhand.woff2) format('woff2')}
 @font-face{font-family:Archivo;font-weight:100 900;font-display:swap;src:url(archivo.woff2) format('woff2')}
-:root{color-scheme:light;--claret:#5c0f2a;--ink:#4a0b21;--sky:#8fcbe8;--gold:#f2b632;--white:#fff;--retro:'Racing Sans One',Impact,sans-serif}
+:root{color-scheme:light;--claret:#5c0f2a;--ink:#4a0b21;--sky:#8fcbe8;--gold:#f2b632;--white:#fff;--retro:Shrikhand,Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
@@ -55,3 +55,4 @@ footer p{max-width:80ch;font-size:15px}
 .one .price{font:400 54px/1 var(--retro)}.one .buy{background:var(--claret);color:#fff;font-weight:700;text-decoration:none;padding:15px 24px}
 .one .btns{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}.one small{font-size:15px}
 .ad{font-size:16px}.ad b{background:var(--gold);padding:2px 8px;margin-right:6px}
+/*tight*/h1,h2,.arts h3{letter-spacing:-.025em;word-spacing:.03em;line-height:1.1}.nav .logo,footer b{letter-spacing:-.05em;word-spacing:.03em}.nav .logo small{letter-spacing:0;word-spacing:0;margin-top:3px}.kit b,.one .price{letter-spacing:-.05em}.kit b{font-size:25cqw;top:18%}.kit b.long{font-size:16cqw;top:20.5%}

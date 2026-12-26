@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Sub 60</title>
+<meta name="description" content="Private page.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Admin | Sub 60">
+<meta property="og:description" content="Private page.">
+<meta property="og:url" content="https://www.sub-sixty.uk/admin.html">
+<meta property="og:image" content="https://www.sub-sixty.uk/share/sub60.jpg">
+<meta property="og:site_name" content="Sub 60">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5c0f2a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="site.css?v=2.2.0">
+</head>
+<body>
+<header class="nav"><div class="in">
+<a class="logo" href="/">SUB 60<small>v2.2.0</small></a>
+<nav aria-label="Main"><a href="/#deals">Deals</a><a class="wide" href="/#guides">Guides</a><a href="stories.html">Stories</a><a class="wide" href="wanted.html">Wanted</a><a href="about.html">About</a></nav>
+</div></header>
+<main>
+<section class="band head"><div class="in"><h1>Admin</h1><p>For David only.</p></div></section>
+<section class="band text"><div class="in">
+<style>[hidden]{display:none!important}.adm label{display:grid;gap:6px;font-weight:700;margin:0 0 14px}.adm input:not([type=checkbox]){font:inherit;font-weight:400;min-height:48px;padding:8px 12px;border:2px solid var(--claret);background:#fff;color:var(--ink);width:100%;box-sizing:border-box}.adm form button{font:700 17px/1 Archivo,Arial,sans-serif;min-height:48px;padding:0 22px;border:0;background:var(--claret);color:#fff;cursor:pointer}.adm .plain{background:none!important;border:0;color:var(--claret)!important;font:inherit;text-decoration:underline;min-height:44px;padding:0 10px 0 0!important;cursor:pointer}.adm .two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.adm label.tick{display:flex;align-items:center;gap:10px}.adm .tick input{width:24px;height:24px}#list h3{font:400 26px/1.1 var(--retro);letter-spacing:-.025em;margin:30px 0 0}#list .when{margin:4px 0 8px}#list li button{border:0;background:none;color:var(--claret);font:inherit;font-size:15px;text-decoration:underline;cursor:pointer;padding:6px}.adm details{background:#e1f1fa;padding:14px 18px;margin:18px 0}.adm summary{font-weight:700;cursor:pointer;min-height:28px}.adm details form{margin-top:14px}</style>
+<div class="adm"><form id="signin" hidden><h2>Sign in</h2><p>We'll email you a code.</p><label>Email<input id="email" type="email" autocomplete="email" required></label><button id="b1">Send code</button><p id="m1" role="status"></p></form>
+<form id="code" hidden><h2>Check your email</h2><p>We sent a code to <b id="sent"></b>. The email says SPTD, because it's the same sign-in.</p><label>Code<input id="otp" inputmode="numeric" autocomplete="one-time-code" required></label><button id="b2">Sign in</button> <button type="button" class="plain" id="again">Use another email</button><p id="m2" role="status"></p></form>
+<div id="noentry" hidden><h2>Not your page</h2><p>You're signed in, but this account can't see the journal.</p><button type="button" class="plain out">Sign out</button></div>
+<div id="journal" hidden><h2>Journal</h2><p id="count" role="status">Loading...</p><label>Search<input id="q" type="search"></label>
+<details><summary>Add a change</summary><form id="add"><label>What changed<input id="s" maxlength="300" required></label><div class="two"><label>Version<input id="v" maxlength="30" required></label><label>Date<input id="d" type="date" required></label></div><label>Part of the site<input id="a" maxlength="40" value="Site" required></label><label class="tick"><input id="l" type="checkbox"> This version went live</label><button id="b3">Add it</button><p id="m3" role="status"></p></form></details>
+<div id="list"></div><button type="button" class="plain out">Sign out</button></div>
+<noscript><p>This page needs JavaScript.</p></noscript></div><script src="admin.js?v=2.2.0" defer></script>
+</div></section>
+</main>
+<footer class="band"><div class="in"><b>SUB 60</b>
+<ul><li><a href="about.html">About</a></li><li><a href="stories.html">Stories</a></li><li><a href="wanted.html">Wanted</a></li><li><a href="care.html">Trainer care</a></li><li><a href="contact.html">Contact</a></li><li><a href="how-we-earn.html">How we earn</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="terms.html">Terms</a></li></ul>
+<p>Independent, and not connected to any of the brands or shops named here. Their names and trade marks belong to them.</p>
+<p>© 2026 Sub 60 is a trading name of CitiIT Limited. Registered in England and Wales, company no. 15811174. VAT no. GB 473 5892 49. ICO registration ZC267323. Registered office: C/O Sg Accounting, 1 Cedar Office Park, Cobham Road, Wimborne, BH21 7SB, United Kingdom.</p><p>Version 2.2.0</p></div></footer>
+
+</body>
+</html>

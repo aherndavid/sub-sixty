@@ -9,9 +9,12 @@
 <meta property="og:title" content="Sub 60">
 <meta property="og:description" content="Retro trainers, track tops and socks from UK shops, all at £60 or less.">
 <meta property="og:url" content="https://www.sub-sixty.uk/">
+<meta property="og:image" content="https://www.sub-sixty.uk/share/sub60.jpg">
+<meta property="og:site_name" content="Sub 60">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#5c0f2a">
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=1.3.0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="site.css?v=1.9.0">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -49,8 +52,8 @@
 .hero svg{width:min(100%,680px);justify-self:end;--a:#fff;--b:#dfe9ee;--c:#8f1a42;--s:#f2b632}
 </style>
 <header class="nav"><div class="in">
-<a class="logo" href="#home">SUB 60<small>v1.3.0</small></a>
-<nav aria-label="Main"><a href="#deals">Deals</a><a class="wide" href="#guides">Guides</a><a href="stories.html">Stories</a><a href="about.html">About</a></nav>
+<a class="logo" href="#home">SUB 60<small>v1.9.0</small></a>
+<nav aria-label="Main"><a href="#deals">Deals</a><a class="wide" href="#guides">Guides</a><a href="stories.html">Stories</a><a class="wide" href="wanted.html">Wanted</a><a href="about.html">About</a></nav>
 </div></header>
 
 <main>
@@ -94,17 +97,12 @@ input[type=range]{accent-color:var(--claret);width:100%;height:46px;margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(158px,46%),1fr));gap:34px 16px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:44px 26px}}
 .deal{display:flex;flex-direction:column;gap:6px}
-.kit{position:relative;display:block;aspect-ratio:1;max-width:250px;width:100%;margin-inline:auto;container-type:inline-size}
-.kit>svg{position:absolute;inset:0;width:100%;height:100%}
-.kit .art{inset:auto;left:20%;top:53%;width:60%;height:34%}
-.kit b{position:absolute;left:20%;right:20%;top:17%;text-align:center;font:400 28cqw/1 var(--retro)}
-.kit b.long{font-size:18cqw;top:21%}
 .deal .was{font-size:16px}.deal .was b{color:#8f1a42}.deal .why{font-size:16px;line-height:1.4}
-.deal .go{margin-top:auto;display:grid;grid-template-columns:1fr 48px;gap:6px;padding-top:6px}
-.go a{background:var(--claret);color:#fff;text-decoration:none;font-weight:700;font-size:16px;line-height:1.15;display:grid;place-items:center;text-align:center;min-height:48px;padding:4px 6px}
+.deal .go{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding-top:6px}
+.go a{grid-column:1/-1;background:var(--claret);color:#fff;text-decoration:none;font-weight:700;font-size:16px;line-height:1.15;display:grid;place-items:center;text-align:center;min-height:48px;padding:4px 6px}
 .go a:hover{background:#8f1a42}
-.go button{border:2px solid var(--claret);background:#fff;cursor:pointer;padding:0;display:grid;place-items:center}
-.go button svg{width:24px;fill:none;stroke:var(--claret);stroke-width:2.4}
+.go button{border:2px solid var(--claret);background:#fff;color:var(--ink);cursor:pointer;padding:0 4px;min-height:46px;display:flex;align-items:center;justify-content:center;gap:6px;font:700 15px/1 Archivo,Arial,sans-serif}
+.go button svg{width:20px;flex:none;stroke-linecap:round;stroke-linejoin:round;fill:none;stroke:var(--claret);stroke-width:2.4}
 .go button[aria-pressed=true]{background:var(--gold)}.go button[aria-pressed=true] svg{fill:var(--claret)}
 #none{padding:30px 0;font-size:20px}
 .note{margin-top:34px;font-size:16px;max-width:66ch}
@@ -167,50 +165,18 @@ dl{margin:0;display:grid;gap:10px}dt{font-weight:700}dd{margin:0}
 <h2>For anyone who likes it old school</h2>
 <div><p>It doesn't matter if you wore it first time round or you've only just found it. Trainers come first, with track tops and socks to go with them.</p>
 <p>We don't sell or post anything. We find the deal and send you to the shop, and the shop handles your order, delivery and returns.</p>
-<p><a href="about.html"><b>More about Sub 60</b></a></p><p><a href="stories.html"><b>Read the stories</b></a></p></div>
+<p><a href="about.html"><b>More about Sub 60</b></a></p><p><a href="stories.html"><b>Read the stories</b></a></p><p><a href="wanted.html"><b>Help find a rare pair</b></a></p></div>
 </div></section>
 </main>
 <footer class="band"><div class="in"><b>SUB 60</b>
-<ul><li><a href="about.html">About</a></li><li><a href="stories.html">Stories</a></li><li><a href="care.html">Trainer care</a></li><li><a href="contact.html">Contact</a></li><li><a href="how-we-earn.html">How we earn</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="terms.html">Terms</a></li></ul>
+<ul><li><a href="about.html">About</a></li><li><a href="stories.html">Stories</a></li><li><a href="wanted.html">Wanted</a></li><li><a href="care.html">Trainer care</a></li><li><a href="contact.html">Contact</a></li><li><a href="how-we-earn.html">How we earn</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="terms.html">Terms</a></li></ul>
 <p>Independent, and not connected to any of the brands or shops named here. Their names and trade marks belong to them.</p>
-<p>© 2026 Sub 60 is a trading name of CitiIT Limited. Registered in England and Wales, company no. 15811174. VAT no. GB 473 5892 49. ICO registration ZC267323. Registered office: C/O Sg Accounting, 1 Cedar Office Park, Cobham Road, Wimborne, BH21 7SB, United Kingdom.</p><p>Version 1.3.0</p></div></footer>
+<p>© 2026 Sub 60 is a trading name of CitiIT Limited. Registered in England and Wales, company no. 15811174. VAT no. GB 473 5892 49. ICO registration ZC267323. Registered office: C/O Sg Accounting, 1 Cedar Office Park, Cobham Road, Wimborne, BH21 7SB, United Kingdom.</p><p>Version 1.9.0</p></div></footer>
 
+<script src="deals.js?v=1.9.0"></script>
+<script src="share.js?v=1.9.0" defer></script>
 <script>
 {
-// ---- The deals. To change one, edit its line. Anything over £60 is left off the page automatically. ----
-// type: shoe, top or socks. fit: m, w or u (unisex). kit: shirt colour. col: main, panels, flash, sole
-const PUMA='https://uk.puma.com/uk/en/pd/',JDM='https://www.jdsports.co.uk/men/mens-footwear/trainers/sale/',JDW='https://www.jdsports.co.uk/women/womens-footwear/trainers/sale/',JDS='https://www.jdsports.co.uk/men/mens-accessories/socks/collection/adidas-originals-trefoil/';
-const DEALS=[
-{id:"moonshoe",name:"Nike Moon Shoe, sail and black",type:'shoe',fit:'m',p:40,was:89.99,shop:'Offspring',kit:'gold',col:["#efe6d2", "#d9cdb3", "#1c1c1e", "#efe6d2"],sizes:"UK 7 to 12, some gone",why:"Pure seventies running shoe. Thin, simple and nothing on it that doesn't need to be there.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/5589689435'},
-{id:"tobacco",name:"adidas Tobacco, red and bronze",type:'shoe',fit:'m',p:50,was:94.99,shop:'Offspring',kit:'sky',col:["#a5392f", "#80562f", "#e8d3ad", "#c98d4c"],sizes:"UK 7 to 12, some gone",why:"Suede, a gum sole and a proper autumn colour. It looks like it came out of an old photo.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/2165263839'},
-{id:"bwarmy",name:"adidas BW Army, white and red",type:'shoe',fit:'m',p:50,was:130,shop:'Offspring',kit:'claret',col:["#ffffff", "#e3e0d8", "#b3202c", "#c98d4c"],sizes:"UK 4 to 7.5",why:"The army trainer look: plain white, a gum sole and just enough red.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/2163119136'},
-{id:"vans44",name:"Vans Authentic Reissue 44, red",type:'shoe',fit:'m',p:50,was:74.99,shop:'Offspring',kit:'sky',col:["#c62a2f", "#a81f25", "#fff6e6", "#fff6e6"],sizes:"UK 4 to 11, low stock",why:"A red canvas-style lace-up with a cream sole. Hard to get simpler than that.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/5140863926'},
-{id:"stan",name:"adidas Stan Smith, white croc",type:'shoe',fit:'m',p:40,was:89.99,shop:'Offspring',kit:'claret',col:["#ffffff", "#dfe3e6", "#b9bdc2", "#ffffff"],sizes:"UK 3 to 8.5",why:"A clean white tennis shoe, with a croc texture so it isn't the same as everyone else's.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/2143119402'},
-{id:"gazind",name:"adidas Gazelle Indoor, silver",type:'shoe',fit:'w',p:50,was:94.99,shop:'Offspring',kit:'gold',col:["#c9ccd0", "#a9adb3", "#7c1f2e", "#c98d4c"],sizes:"UK 4 to 5 only",why:"Silver, dark red and gum. A bit flash, in a good way.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/2168497585'},
-{id:"adistar",name:"adidas Adistar Moulded, green",type:'shoe',fit:'w',p:40,was:94.99,shop:'Offspring',kit:'claret',col:["#cfe0c4", "#8fb39a", "#1f6b4a", "#ffffff"],sizes:"UK 3.5 to 11, some gone",why:"Old-school runner shape in three shades of green.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/5563119271'},
-{id:"dbz",name:"Converse x Dragon Ball Z All Star Hi",type:'shoe',fit:'m',p:40,was:74.99,shop:'Offspring',kit:'sky',col:["#e8622a", "#1f3f86", "#ffffff", "#ffffff"],sizes:"UK 5 to 10.5",why:"The basketball hi-top everyone knows, with cartoon colours. One for the nineties kids.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/2411063889'},
-{id:"glenburn",lab:"Larger sizes",name:"adidas Glenburn, black and gum",type:'shoe',fit:'m',p:44,was:75,shop:'Offspring',kit:'gold',col:["#26262a", "#1a1a1d", "#f1e6cf", "#c98d4c"],sizes:"UK 7 to 12, some gone",why:"Black, cream and gum. The one that goes with anything.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/5566958796'},
-{id:"moongreen",lab:"Smaller sizes",name:"Nike Moon Shoe, green",type:'shoe',fit:'u',p:44,was:89.99,shop:'Offspring',kit:'claret',col:["#1f8a63", "#e9e2d6", "#e9e2d6", "#c98d4c"],sizes:"UK 3 to 8.5, some gone",why:"The same seventies runner in a bright green, with a gum waffle sole.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/5543119352'},
-{id:"daybreak",lab:"Smaller sizes",name:"Nike Daybreak, bright blue",type:'shoe',fit:'u',p:44,was:100,shop:'Offspring',kit:'gold',col:["#2347b8", "#1b3890", "#f3ecd9", "#f3ecd9"],sizes:"UK 4 to 6.5, low stock",why:"A seventies-style runner in a proper bright blue, with a cream sole.",url:'https://www.offspring.co.uk/view/product/offspring_catalog/6/5510036364'},
-{id:'rbk-cl',name:'Reebok Classic Leather',type:'shoe',fit:'m',p:40,was:79.99,shop:'Sports Direct',kit:'claret',col:['#3a3a3d','#232326','#fff','#fff'],url:'https://www.sportsdirect.com/reebok-classic-leather-mens-trainers-124051'},
-{id:'puma-red',name:'Puma Suede Classic, red',type:'shoe',fit:'u',p:45,was:75,shop:'Puma',kit:'sky',col:['#a3223a','#7c152a','#fff','#fff'],url:PUMA+'suede-classic-sneakers-unisex/399781?swatch=05'},
-{id:'gazelle-w',name:'adidas Originals Gazelle',type:'shoe',fit:'w',p:50,was:90,shop:'JD Sports',kit:'gold',col:['#1d3f7a','#142c57','#fff','#fff3d6'],url:'https://www.jdsports.co.uk/women/womens-footwear/classic-trainers/collection/adidas-originals-gazelle-indoor-/sale/'},
-{id:'clubc-m',name:'Reebok Club C 85',type:'shoe',fit:'m',p:40,was:75,shop:'JD Sports',kit:'claret',col:['#fffaf0','#f1e6cf','#3d7d5a','#fffaf0'],url:JDM},
-{id:'puma-amber',name:'Puma Suede Classic, amber',type:'shoe',fit:'u',p:38,was:75,shop:'Puma',kit:'sky',col:['#e08a1e','#bf6d0c','#fff','#fff'],url:PUMA+'suede-classic-sneakers-unisex/399781?swatch=04'},
-{id:'rimini',name:'Ellesse Rimini track top, teal',type:'top',fit:'m',p:46.95,was:69.95,shop:'Standout',kit:'gold',col:['#1f7a78','#16595a','#fff','#fff'],url:'https://www.standout.co.uk/mens/clothing/track-tops-and-tracksuits/track-tops/'},
-{id:'zx750',name:'adidas Originals ZX 750',type:'shoe',fit:'m',p:60,was:85,shop:'JD Sports',kit:'claret',col:['#2b5fa8','#8f969e','#f2b632','#fff'],url:JDM},
-{id:'nylon89',name:'Reebok Classic Nylon 89',type:'shoe',fit:'m',p:35,was:70,shop:'JD Sports',kit:'sky',col:['#26365c','#9aa3ad','#fff','#fff'],url:JDM},
-{id:'puma-green',name:'Puma Suede Classic, green',type:'shoe',fit:'u',p:45,was:75,shop:'Puma',kit:'gold',col:['#1f5a45','#143f30','#fff','#fff'],url:PUMA+'suede-classic-sneakers-unisex/399781?swatch=15'},
-{id:'socks3',name:'adidas Originals crew socks, 3 pairs',type:'socks',fit:'u',p:12,shop:'JD Sports',kit:'claret',col:['#5c0f2a','#2b5fa8','#fff','#fff'],url:JDS},
-{id:'cl-w',name:'Reebok Classic Leather',type:'shoe',fit:'w',p:40,was:75,shop:'JD Sports',kit:'sky',col:['#fff','#e4e8ea','#8f1a42','#d29a5a'],url:JDW},
-{id:'hstreet',name:'Puma H-Street OG, ivory',type:'shoe',fit:'u',p:38,was:85,shop:'Puma',kit:'claret',col:['#f3ead6','#c9ccd0','#8f969e','#fff'],url:PUMA+'h-street-og-sneakers-unisex/403692?swatch=05'},
-{id:'gola-gs',name:'Gola Grandslam Trident',type:'shoe',fit:'m',p:47.99,was:89.99,shop:'Express Trainers',kit:'sky',col:['#fff','#e6dcc6','#c9541c','#d29a5a'],url:'https://www.expresstrainers.com/gola-classics-192-s/'},
-{id:'roma',name:'Ellesse Roma track top, black',type:'top',fit:'m',p:59.95,was:69.95,shop:'Standout',kit:'gold',col:['#232326','#232326','#fff','#fff'],url:'https://www.standout.co.uk/mens/sale/clothing/track-tops-and-tracksuits/'},
-{id:'socks6',name:'adidas Originals cushion socks, 6 pairs',type:'socks',fit:'u',p:20,shop:'JD Sports',kit:'claret',col:['#2b5fa8','#5c0f2a','#fff','#fff'],url:JDS}
-];
-// ---- The front of the shop. Use the ids from the list above. ----
-const WEEK={id:'puma-amber',why:'The cheapest Puma Suede we found, and half the usual price.',until:'2027-01-02'};  // after this date the heading changes to "Our top pick"
-const NEW=["moonshoe", "moongreen", "tobacco", "bwarmy", "glenburn", "vans44", "adistar", "stan"];
 const KIT={claret:['#5c0f2a','#8fcbe8','#fff'],sky:['#8fcbe8','#5c0f2a','#4a0b21'],gold:['#f2b632','#5c0f2a','#4a0b21']};
 const CATS=[['all','Everything'],['shoe','Trainers'],['top','Track tops'],['socks','Socks'],['saved','Saved']];
 const FIT={m:"Men's",w:"Women's",u:'Unisex'},ART={shoe:'0 0 304 150',top:'0 0 200 180',socks:'0 0 200 180'};
@@ -226,7 +192,7 @@ const shirt=(d,band)=>{const[k,t,i]=KIT[band&&d.kit==="gold"?"claret":d.kit];ret
 const go=d=>`${/\/pd\/|sportsdirect|offspring/.test(d.url)?"See":"Find"} it at ${d.shop}`;
 const card=d=>{const on=S.saved.includes(d.id);return `<article class="deal">${shirt(d)}
 <h3>${d.name}</h3><p class="was">${d.lab||FIT[d.fit]}${d.was?`. Was ${gbp(d.was)}, <b>save ${gbp(Math.round((d.was-d.p)*100)/100)}</b>`:''}</p>${d.sizes?`<p class="was">${d.sizes}</p>`:''}${d.why?`<p class="why">${d.why}</p>`:''}
-<div class="go"><a href="${d.url}" rel="sponsored nofollow noopener" target="_blank">${go(d)}</a><button type="button" data-id="${d.id}" aria-pressed="${on}" aria-label="Save ${d.name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.5 3 12 3 8.7 3 6 5 4 7.5 4 9.500 4 11 5 12 6.700 13 5 14.500 4 16.500 4 19 4 21 6 21 8.700 21 12 19 15.500 12 20.500Z"/></svg></button></div></article>`};
+<div class="go"><a href="${d.url}" rel="sponsored nofollow noopener" target="_blank">${go(d)}</a><button type="button" data-id="${d.id}" aria-pressed="${on}" aria-label="Save ${d.name}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.5 3 12 3 8.7 3 6 5 4 7.5 4 9.500 4 11 5 12 6.700 13 5 14.500 4 16.500 4 19 4 21 6 21 8.700 21 12 19 15.500 12 20.500Z"/></svg>Save</button><button type="button" data-share data-url="deal/${d.id}.html" data-title="${d.name}" data-text="${d.name}, ${gbp(d.p)} at ${d.shop}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v8h14v-8"/></svg>Share</button></div></article>`};
 
 const draw=()=>{
 $('cats').innerHTML=CATS.map(([v,n])=>`<button type="button" data-cat="${v}" aria-pressed="${S.cat===v}">${n}${v==='saved'?` (${S.saved.length})`:''}</button>`).join('');
@@ -244,10 +210,10 @@ $('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){
 $('fit').addEventListener('change',e=>set({fit:e.target.value}));
 $('sort').addEventListener('change',e=>set({sort:e.target.value}));
 $('max').addEventListener('input',e=>set({max:+e.target.value}));
-$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;set({saved:S.saved.includes(id)?S.saved.filter(x=>x!==id):[...S.saved,id]});$('grid').querySelector(`[data-id="${id}"]`)?.focus()});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=b.dataset.id;set({saved:S.saved.includes(id)?S.saved.filter(x=>x!==id):[...S.saved,id]});$('grid').querySelector(`[data-id="${id}"]`)?.focus()});
 draw();
 const live=id=>DEALS.find(d=>d.id===id&&d.p<=60),w=live(WEEK.id),REL='rel="sponsored nofollow noopener" target="_blank"';
-if(w){$('week').innerHTML=`${shirt(w,1)}<div class="info"><h3>${w.name}</h3><p>${FIT[w.fit]}. Was ${gbp(w.was)}, <b>save ${gbp(w.was-w.p)}</b></p><p>${WEEK.why}</p><p class="go"><a href="${w.url}" ${REL}>${go(w)}</a></p></div>`;
+if(w){$('week').innerHTML=`${shirt(w,1)}<div class="info"><h3>${w.name}</h3><p>${FIT[w.fit]}. Was ${gbp(w.was)}, <b>save ${gbp(w.was-w.p)}</b></p><p>${WEEK.why}</p><p class="go"><a href="${w.url}" ${REL}>${go(w)}</a></p><p><button type="button" class="sharebtn" data-share data-url="deal/${w.id}.html" data-title="${w.name}" data-text="${w.name}, ${gbp(w.p)} at ${w.shop}">Share this deal</button></p></div>`;
 if(new Date()>new Date(WEEK.until+'T23:59:59'))$('weekh').textContent='Our top pick'}
 $('new').innerHTML=NEW.map(live).filter(Boolean).map(d=>`<a href="${d.url}" ${REL}>${shirt(d,1)}<span>${d.name}</span></a>`).join('');
 }

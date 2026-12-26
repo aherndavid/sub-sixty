@@ -36,3 +36,22 @@ footer p{max-width:80ch;font-size:15px}
 .big{font-size:clamp(22px,5.6vw,32px);font-weight:700}
 @media(max-width:460px){.nav .wide{display:none}}
 .text article+article{margin-top:46px;padding-top:40px;border-top:12px solid var(--gold)}.text article h2{margin-top:0;font-size:38px}
+.kit{position:relative;display:block;aspect-ratio:1;max-width:250px;width:100%;margin-inline:auto;container-type:inline-size}
+.kit>svg{position:absolute;inset:0;width:100%;height:100%}
+.kit .art{inset:auto;left:20%;top:53%;width:60%;height:34%}
+.kit b{position:absolute;left:20%;right:20%;top:17%;text-align:center;font:400 28cqw/1 var(--retro)}
+.kit b.long{font-size:18cqw;top:21%}
+.sharebtn{font:700 16px/1 Archivo,Arial,sans-serif;min-height:46px;padding:0 18px;border:2px solid var(--claret);background:#fff;color:var(--ink);cursor:pointer}
+.sharebtn:hover,.go button:hover{background:var(--gold)}
+#sharebox{border:0;border-top:12px solid var(--gold);padding:22px;width:min(380px,calc(100vw - 32px));background:#fff;color:var(--ink)}
+#sharebox::backdrop{background:#2a0513b3}
+#sharebox h2{font-size:30px}#sharebox p{margin:8px 0 16px}
+#sharebox div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#sharebox a,#sharebox button{display:grid;place-items:center;min-height:48px;border:0;background:var(--claret);color:#fff;font:700 16px/1 Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+#sharebox .copy{grid-column:1/-1;background:var(--gold);color:var(--ink)}#sharebox .x{grid-column:1/-1;background:#fff;color:var(--ink);border:2px solid var(--claret)}
+.want{background:var(--gold);padding:22px;display:grid;gap:18px;margin:26px 0 38px}.want svg{width:min(100%,420px);margin-inline:auto}.want h2{margin:0 0 6px!important;font-size:32px}.want .btns{display:flex;flex-wrap:wrap;gap:8px;margin:0}.want .buy{background:var(--claret);color:#fff;font-weight:700;text-decoration:none;padding:12px 20px}
+.one .in{max-width:900px;display:grid;gap:30px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.one .kit{max-width:380px}.one .info{display:grid;gap:14px;justify-items:start}.one h1{font-size:clamp(36px,6vw,56px)}
+.one .price{font:400 54px/1 var(--retro)}.one .buy{background:var(--claret);color:#fff;font-weight:700;text-decoration:none;padding:15px 24px}
+.one .btns{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}.one small{font-size:15px}
+.ad{font-size:16px}.ad b{background:var(--gold);padding:2px 8px;margin-right:6px}

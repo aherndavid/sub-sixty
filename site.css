@@ -1,0 +1,38 @@
+/* Sub 60: shared look for every page. Eighties football kit: sky pinstripe, claret, gold. */
+@font-face{font-family:'Racing Sans One';font-display:swap;src:url(racing-sans-one.woff2) format('woff2')}
+@font-face{font-family:Archivo;font-weight:100 900;font-display:swap;src:url(archivo.woff2) format('woff2')}
+:root{color-scheme:light;--claret:#5c0f2a;--ink:#4a0b21;--sky:#8fcbe8;--gold:#f2b632;--white:#fff;--retro:'Racing Sans One',Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:var(--retro);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,46px)}h3{font-size:20px;line-height:1.2;margin:0}p{margin:0}
+.band{padding:clamp(30px,5vw,60px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+a{color:var(--claret)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;box-shadow:0 0 0 3px var(--claret)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.nav{position:sticky;top:0;z-index:5;background:var(--claret);padding:7px max(5vw,18px)}
+.nav>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nav a{color:#fff;text-decoration:none;font-weight:700;padding:12px 7px}
+.nav .logo{font:34px/1 var(--retro);color:var(--gold);padding:4px 0;white-space:nowrap}
+.nav .logo small{display:block;font:600 13px/1.2 Archivo,Arial,sans-serif;color:#fff}
+.nav nav{display:flex;font-size:16px}
+footer{background:var(--claret);color:#fff}
+footer a{color:#fff}
+footer .in{display:grid;gap:20px}
+footer b{font:400 40px/1 var(--retro);color:var(--gold)}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 22px}
+footer li a{display:inline-block;padding:11px 0}
+footer p{max-width:80ch;font-size:15px}
+/* Text pages */
+.head{background:repeating-linear-gradient(90deg,#b9e0f2 0 3px,var(--sky) 3px 30px);border-bottom:12px solid var(--gold)}
+.head h1{font-size:clamp(42px,7vw,72px)}.head p{margin-top:12px;font-weight:600}
+.text .in{max-width:760px;margin-inline:auto}
+.text h2{font-size:30px;margin:38px 0 10px}.text h2:first-child{margin-top:0}
+.text p,.text ul{margin:0 0 14px}.text ul{padding-left:22px}.text li{margin-bottom:8px}
+.text a{overflow-wrap:anywhere}
+.text dl{margin:0 0 14px}.text dt{font-weight:700;margin-top:14px}.text dd{margin:2px 0 0}
+.big{font-size:clamp(22px,5.6vw,32px);font-weight:700}
+@media(max-width:460px){.nav .wide{display:none}}
+.text article+article{margin-top:46px;padding-top:40px;border-top:12px solid var(--gold)}.text article h2{margin-top:0;font-size:38px}

@@ -23,7 +23,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 Archivo,Ari
 h1,h2,p{margin:0}h1,h2{font:400 1em/1.08 var(--big);text-transform:uppercase;text-wrap:balance}
 a{color:inherit}:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 header,main>section,footer{padding-inline:max(5vw,18px)}.in{max-width:1180px;margin:auto}
-header{padding-block:18px;border-bottom:2px solid var(--ink)}header b{font:400 38px/1 var(--big)}
+header{padding-block:18px;border-bottom:2px solid var(--ink)}header small{display:block;margin-top:4px;font-weight:600;font-size:13px;line-height:1.2}header b{font:400 38px/1 var(--big)}
 .hero{padding-block:clamp(36px,6vw,84px)}
 .hero .in{display:grid;gap:34px;align-items:center}
 @media(min-width:820px){.hero .in{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px}}
@@ -35,13 +35,15 @@ h1{font-size:clamp(46px,5.4vw,76px)}.hero p{margin-top:16px;font-size:clamp(18px
 .drop h2 span{display:block}.drop.wait h2{opacity:0}.drop.name h2{transform:translateY(20cqh) scale(1.75)}
 .what{background:var(--ink);color:var(--paper);padding-block:clamp(36px,5vw,68px)}
 .what .in{display:grid;gap:28px 50px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+/* Dark band stretches so the footer sits at the bottom of the screen */
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}main{flex:1;display:flex;flex-direction:column}.what{flex:1;display:grid;align-items:center}.what .in{width:100%}
 .what h2{font-size:30px;margin-bottom:10px}
 footer{background:var(--khaki);color:var(--paper);padding-block:30px;font-size:15px}footer p+p{margin-top:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="in"><b>SUB 60</b></div></header>
+<header><div class="in"><b>SUB 60</b><small>v2.3.0</small></div></header>
 <main>
 <section class="hero"><div class="in">
 <div><p class="soon" style="margin-top:0">Coming soon</p><h1>Classic trainers, eighties money</h1><p>Sub 60 is a new home for retro trainers. We search the UK shops for old-school pairs at a good price, nearly all of them £60 or less, and put them in one place.</p></div>
@@ -54,7 +56,8 @@ footer{background:var(--khaki);color:var(--paper);padding-block:30px;font-size:1
 </div></section>
 </main>
 <footer><div class="in"><p>Independent, and not connected to any of the brands shown or named here. Their names and trade marks belong to them.</p>
-<p>© 2026 Sub 60 is a trading name of CitiIT Limited. Registered in England and Wales, company no. 15811174. VAT no. GB 473 5892 49. ICO registration ZC267323. Registered office: C/O Sg Accounting, 1 Cedar Office Park, Cobham Road, Wimborne, BH21 7SB, United Kingdom.</p></div></footer>
+<p>© 2026 Sub 60 is a trading name of CitiIT Limited. Registered in England and Wales, company no. 15811174. VAT no. GB 473 5892 49. ICO registration ZC267323. Registered office: C/O Sg Accounting, 1 Cedar Office Park, Cobham Road, Wimborne, BH21 7SB, United Kingdom.</p>
+<p>Version 2.3.0</p></div></footer>
 <script>
 {
 const box=document.querySelector('.drop'),v=box.querySelector('video');
